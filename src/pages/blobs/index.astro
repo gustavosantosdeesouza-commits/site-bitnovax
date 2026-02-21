@@ -1,26 +1,99 @@
----
-import Layout from '../../layouts/Layout.astro';
-import Markdown from '../../components/Markdown.astro';
-import ShapeEditor from './_components/ShapeEditor.tsx';
-import { uploadDisabled } from '../../utils';
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BitNovaX</title>
 
-const explainer = `
-[Netlify Blobs](https://docs.netlify.com/blobs/overview/) provides an object store for any kind of data, be it JSON, binary, 
-or [really](https://mk.gg/projects/chalkstream) anything else ([really!](https://mk.gg/projects/turbofan)). In this example, the blob store is used to **hold the data of user-generated random blobby shapes**.
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+}
 
-Below is an Astro island with a React component for editing, uploading and viewing blobs to the blob store 🙂.
-`;
+header{
+background:#020617;
+padding:20px;
+}
 
-const uploadDisabledText = `
-User uploads are disabled in this site. To run your own and try it out: 
-<a href="https://app.netlify.com/start/deploy?repository=https://github.com/netlify-templates/astro-platform-starter">
-<img src="https://www.netlify.com/img/deploy/button.svg" style="display: inline;" alt="Deploy to Netlify" />
-</a>
-`;
----
+h1{
+color:#22c55e;
+}
 
-<Layout title="Blobs">
-    <h1 class="mb-10">Blobs x Blobs</h1>
-    <Markdown content={explainer} class="mb-12" />
-    <ShapeEditor client:load />
-</Layout>
+.hero{
+padding:60px 20px;
+}
+
+button{
+padding:12px 25px;
+background:#22c55e;
+border:none;
+color:white;
+font-size:18px;
+border-radius:8px;
+cursor:pointer;
+}
+
+section{
+padding:40px 20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin:10px;
+border-radius:10px;
+display:inline-block;
+width:250px;
+}
+
+footer{
+background:#020617;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>BitNovaX</h1>
+<p>A nova geração de criptomoedas</p>
+</header>
+
+<div class="hero">
+<h2>Bem vindo à BitNovaX</h2>
+<p>Uma plataforma moderna de criptomoedas.</p>
+<button>Começar</button>
+</div>
+
+<section>
+<h2>Recursos</h2>
+
+<div class="card">
+<h3>Segurança</h3>
+<p>Proteção avançada para seus ativos.</p>
+</div>
+
+<div class="card">
+<h3>Rápido</h3>
+<p>Transações quase instantâneas.</p>
+</div>
+
+<div class="card">
+<h3>Descentralizado</h3>
+<p>Controle total do usuário.</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 BitNovaX</p>
+</footer>
+
+</body>
+</html>
